@@ -17,12 +17,18 @@ FILES = {
 
 
 def load_csv(file_path):
-    """Carrega um arquivo CSV."""
+    """
+    Carrega os dados preservando os valores originais como texto.
+
+    Evita alterações em identificadores como EANs e CNPJs
+    durante a leitura dos arquivos.
+    """
     return pd.read_csv(
         file_path,
         sep=None,
         engine="python",
-        encoding="utf-8-sig"
+        encoding="utf-8-sig",
+        dtype="string"
     )
 
 
@@ -39,13 +45,28 @@ def profile_dataframe(name, df):
     print("\nNomes das colunas:")
     print(df.columns.tolist())
 
-    print("\nTipos de dados:")
+    print("\nTipos de dados na leitura:")
     print(df.dtypes.to_string())
 
     print("\nValores nulos:")
     print(df.isnull().sum().to_string())
 
-    print(f"\nLinhas duplicadas: {df.duplicated().sum()}")
+    # Análise detalhada de duplicidades
+    mascara_duplicados = df.duplicated(keep=False)
+
+    grupos_duplicados = (
+        df.loc[mascara_duplicados]
+        .drop_duplicates()
+        .shape[0]
+    )
+
+    linhas_envolvidas = int(mascara_duplicados.sum())
+    linhas_excedentes = int(df.duplicated().sum())
+
+    print("\nAnálise de duplicidades:")
+    print(f"Grupos de linhas integralmente duplicadas: {grupos_duplicados}")
+    print(f"Linhas envolvidas em duplicidades: {linhas_envolvidas}")
+    print(f"Linhas excedentes após a primeira ocorrência: {linhas_excedentes}")
 
     print("\nValores distintos por coluna:")
     print(df.nunique(dropna=True).to_string())

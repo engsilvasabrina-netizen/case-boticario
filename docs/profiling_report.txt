@@ -8,17 +8,17 @@ Colunas: 10
 Nomes das colunas:
 ['dt_fatura', 'grp_comercial', 'cnpj_distribuidor', 'cnpj_cliente', 'ean_sku', 'cod_cfop', 'cod_vendedor', 'vlr_comissao_vendedor', 'valor', 'qtd']
 
-Tipos de dados:
-dt_fatura                    str
-grp_comercial                str
-cnpj_distribuidor        float64
-cnpj_cliente               int64
-ean_sku                    int64
-cod_cfop                   int64
-cod_vendedor               int64
-vlr_comissao_vendedor    float64
-valor                        str
-qtd                        int64
+Tipos de dados na leitura:
+dt_fatura                string
+grp_comercial            string
+cnpj_distribuidor        string
+cnpj_cliente             string
+ean_sku                  string
+cod_cfop                 string
+cod_vendedor             string
+vlr_comissao_vendedor    string
+valor                    string
+qtd                      string
 
 Valores nulos:
 dt_fatura                0
@@ -32,7 +32,10 @@ vlr_comissao_vendedor    0
 valor                    0
 qtd                      0
 
-Linhas duplicadas: 6
+Análise de duplicidades:
+Grupos de linhas integralmente duplicadas: 6
+Linhas envolvidas em duplicidades: 12
+Linhas excedentes após a primeira ocorrência: 6
 
 Valores distintos por coluna:
 dt_fatura                 219
@@ -55,13 +58,13 @@ Colunas: 6
 Nomes das colunas:
 ['cod_ean', 'des_material', 'des_marca', 'des_categoria', 'des_subcategoria', 'des_familia']
 
-Tipos de dados:
-cod_ean             float64
-des_material            str
-des_marca               str
-des_categoria           str
-des_subcategoria        str
-des_familia             str
+Tipos de dados na leitura:
+cod_ean             string
+des_material        string
+des_marca           string
+des_categoria       string
+des_subcategoria    string
+des_familia         string
 
 Valores nulos:
 cod_ean             1
@@ -71,7 +74,10 @@ des_categoria       1
 des_subcategoria    1
 des_familia         1
 
-Linhas duplicadas: 11
+Análise de duplicidades:
+Grupos de linhas integralmente duplicadas: 11
+Linhas envolvidas em duplicidades: 22
+Linhas excedentes após a primeira ocorrência: 11
 
 Valores distintos por coluna:
 cod_ean             961
@@ -90,16 +96,16 @@ Colunas: 9
 Nomes das colunas:
 ['cnpj_distribuidor', 'grp_comercial', 'regiao_escritorio_vendas', 'cd_faturamento', 'estado_faturamento', 'head_comercial', 'gerente', 'executivo', 'canal']
 
-Tipos de dados:
-cnpj_distribuidor           str
-grp_comercial               str
-regiao_escritorio_vendas    str
-cd_faturamento              str
-estado_faturamento          str
-head_comercial              str
-gerente                     str
-executivo                   str
-canal                       str
+Tipos de dados na leitura:
+cnpj_distribuidor           string
+grp_comercial               string
+regiao_escritorio_vendas    string
+cd_faturamento              string
+estado_faturamento          string
+head_comercial              string
+gerente                     string
+executivo                   string
+canal                       string
 
 Valores nulos:
 cnpj_distribuidor            0
@@ -112,7 +118,10 @@ gerente                      0
 executivo                   27
 canal                       84
 
-Linhas duplicadas: 0
+Análise de duplicidades:
+Grupos de linhas integralmente duplicadas: 0
+Linhas envolvidas em duplicidades: 0
+Linhas excedentes após a primeira ocorrência: 0
 
 Valores distintos por coluna:
 cnpj_distribuidor           103
