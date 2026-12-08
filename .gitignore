@@ -14,3 +14,11 @@ bases_2647/
 data/staging/
 
 README_CASE_DADOS_2647*.html
+
+# Ambientes virtuais
+.venv/
+.venv-airflow/
+
+# Airflow local
+.airflow/
+logs/
