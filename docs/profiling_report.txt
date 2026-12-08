@@ -1,0 +1,126 @@
+
+============================================================
+BASE: FATURAMENTO
+============================================================
+Linhas: 9493
+Colunas: 10
+
+Nomes das colunas:
+['dt_fatura', 'grp_comercial', 'cnpj_distribuidor', 'cnpj_cliente', 'ean_sku', 'cod_cfop', 'cod_vendedor', 'vlr_comissao_vendedor', 'valor', 'qtd']
+
+Tipos de dados:
+dt_fatura                    str
+grp_comercial                str
+cnpj_distribuidor        float64
+cnpj_cliente               int64
+ean_sku                    int64
+cod_cfop                   int64
+cod_vendedor               int64
+vlr_comissao_vendedor    float64
+valor                        str
+qtd                        int64
+
+Valores nulos:
+dt_fatura                0
+grp_comercial            0
+cnpj_distribuidor        0
+cnpj_cliente             0
+ean_sku                  0
+cod_cfop                 0
+cod_vendedor             0
+vlr_comissao_vendedor    0
+valor                    0
+qtd                      0
+
+Linhas duplicadas: 6
+
+Valores distintos por coluna:
+dt_fatura                 219
+grp_comercial               3
+cnpj_distribuidor           3
+cnpj_cliente             1219
+ean_sku                   687
+cod_cfop                    7
+cod_vendedor               97
+vlr_comissao_vendedor      13
+valor                     696
+qtd                        57
+
+============================================================
+BASE: PRODUTOS
+============================================================
+Linhas: 973
+Colunas: 6
+
+Nomes das colunas:
+['cod_ean', 'des_material', 'des_marca', 'des_categoria', 'des_subcategoria', 'des_familia']
+
+Tipos de dados:
+cod_ean             float64
+des_material            str
+des_marca               str
+des_categoria           str
+des_subcategoria        str
+des_familia             str
+
+Valores nulos:
+cod_ean             1
+des_material        1
+des_marca           1
+des_categoria       1
+des_subcategoria    1
+des_familia         1
+
+Linhas duplicadas: 11
+
+Valores distintos por coluna:
+cod_ean             961
+des_material        929
+des_marca            28
+des_categoria        15
+des_subcategoria     43
+des_familia         337
+
+============================================================
+BASE: HIERARQUIA
+============================================================
+Linhas: 103
+Colunas: 9
+
+Nomes das colunas:
+['cnpj_distribuidor', 'grp_comercial', 'regiao_escritorio_vendas', 'cd_faturamento', 'estado_faturamento', 'head_comercial', 'gerente', 'executivo', 'canal']
+
+Tipos de dados:
+cnpj_distribuidor           str
+grp_comercial               str
+regiao_escritorio_vendas    str
+cd_faturamento              str
+estado_faturamento          str
+head_comercial              str
+gerente                     str
+executivo                   str
+canal                       str
+
+Valores nulos:
+cnpj_distribuidor            0
+grp_comercial                0
+regiao_escritorio_vendas    34
+cd_faturamento              85
+estado_faturamento          84
+head_comercial               0
+gerente                      0
+executivo                   27
+canal                       84
+
+Linhas duplicadas: 0
+
+Valores distintos por coluna:
+cnpj_distribuidor           103
+grp_comercial                39
+regiao_escritorio_vendas      7
+cd_faturamento                2
+estado_faturamento            2
+head_comercial                5
+gerente                      12
+executivo                    11
+canal                         3

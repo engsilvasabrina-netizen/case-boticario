@@ -1,0 +1,16 @@
+﻿.venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+application_default_credentials.json
+*service-account*.json
+*credentials*.json
+
+bases_2647/
+data/staging/
+
+README_CASE_DADOS_2647*.html

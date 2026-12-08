@@ -1,0 +1,84 @@
+=================================================================
+INVESTIGAÇÃO DE QUALIDADE DOS DADOS
+=================================================================
+
+1. CADASTRO DE PRODUTOS
+Linhas no cadastro: 973
+Linhas sem EAN: 1
+EANs duplicados (grupos): 11
+EANs duplicados com divergência de atributos: 0
+
+Exemplos de EANs duplicados:
+ean_normalizado                                            des_material    des_marca des_categoria des_subcategoria des_familia
+789108033078417                           ESTJ INTENTION FOR MAN REG/22 EUDORA GIFTS           KIT              KIT   INTENTION
+789108033078417                           ESTJ INTENTION FOR MAN REG/22 EUDORA GIFTS           KIT              KIT   INTENTION
+789108033523504                SOUL K/M BAT HID/MAT CAST PASSAR V2 3,7G  EUDORA MAKE     MAQUIAGEM             BOCA     KISS ME
+789108033523504                SOUL K/M BAT HID/MAT CAST PASSAR V2 3,7G  EUDORA MAKE     MAQUIAGEM             BOCA     KISS ME
+789108033532285                          SOUL K/M BAT HID AVELA V3 3,7G  EUDORA MAKE     MAQUIAGEM             BOCA     KISS ME
+789108033532285                          SOUL K/M BAT HID AVELA V3 3,7G  EUDORA MAKE     MAQUIAGEM             BOCA     KISS ME
+789108033558841 EUDORA GLAM SKIN PLASTIA BASE LIQUIDA SEMI MATTE COR 10  EUDORA MAKE     MAQUIAGEM             PELE  SEMI MATTE
+789108033558841 EUDORA GLAM SKIN PLASTIA BASE LIQUIDA SEMI MATTE COR 10  EUDORA MAKE     MAQUIAGEM             PELE  SEMI MATTE
+789108033566174                             ESTJ DIVA ESPLENDIDA NAM/24 EUDORA GIFTS           KIT    KIT NAMORADOS        DIVA
+789108033566174                             ESTJ DIVA ESPLENDIDA NAM/24 EUDORA GIFTS           KIT    KIT NAMORADOS        DIVA
+789108033566372                    EUDORA GLAM CASE BATOM POWER U COR 2  EUDORA MAKE     MAQUIAGEM             BOCA        CASE
+789108033566372                    EUDORA GLAM CASE BATOM POWER U COR 2  EUDORA MAKE     MAQUIAGEM             BOCA        CASE
+789108033566419                    EUDORA GLAM CASE BATOM POWER U COR 3  EUDORA MAKE     MAQUIAGEM             BOCA        CASE
+789108033566419                    EUDORA GLAM CASE BATOM POWER U COR 3  EUDORA MAKE     MAQUIAGEM             BOCA        CASE
+789108033566426                 GLAM CASE BAT AMULIPS DOUR/SOFIST PLAST  EUDORA MAKE     MAQUIAGEM             BOCA        CASE
+789108033566426                 GLAM CASE BAT AMULIPS DOUR/SOFIST PLAST  EUDORA MAKE     MAQUIAGEM             BOCA        CASE
+789108033566433                GLAM CASE BAT AMULIPS ROSA GLAMOUR PLAST  EUDORA MAKE     MAQUIAGEM             BOCA        CASE
+789108033566433                GLAM CASE BAT AMULIPS ROSA GLAMOUR PLAST  EUDORA MAKE     MAQUIAGEM             BOCA        CASE
+789108033566464                    EUDORA GLAM CASE BATOM POWER U COR 1  EUDORA MAKE     MAQUIAGEM             BOCA        CASE
+789108033566464                    EUDORA GLAM CASE BATOM POWER U COR 1  EUDORA MAKE     MAQUIAGEM             BOCA        CASE
+
+
+2. INTEGRIDADE REFERENCIAL: FATURAMENTO x PRODUTOS
+Total de vendas: 9493
+Vendas sem correspondência de produto: 489
+EANs distintos sem cadastro: 161
+Faturamento associado às vendas sem produto: R$ 25410.15
+
+Exemplos de EANs sem cadastro:
+ean_normalizado
+789988852020051    65
+789108033557646    47
+789108033812844    10
+789988852003474     9
+789988852021898     9
+789988852003788     8
+789108033556755     7
+789898947943558     6
+789988852019192     6
+600118159129257     6
+789108033521906     5
+789988852020617     5
+789988852020587     5
+789988852021652     5
+789988852022338     5
+789108033937455     5
+789108033481835     5
+789988852025711     5
+789988852025773     5
+789988852024691     5
+
+
+3. INTEGRIDADE REFERENCIAL: FATURAMENTO x HIERARQUIA
+Total de vendas: 9493
+Vendas sem correspondência de CNPJ na hierarquia: 21
+CNPJs de distribuidores com tamanho diferente de 14 dígitos: 9493
+
+Exemplos de CNPJs sem correspondência:
+cnpj_distribuidor
+2.42959152000144E+14    21
+
+
+4. DUPLICIDADE DE CNPJ NA HIERARQUIA
+CNPJs duplicados após normalização: 1
+  cnpj_distribuidor                 grp_comercial regiao_escritorio_vendas cd_faturamento estado_faturamento      head_comercial                   gerente                         executivo   canal cnpj_normalizado
+ 242.959152.0001-03 TOTALMENTE BELA DISTRIBUIDORA     Regional N / NE / CO           DE01                 ES AMANDA PINNA SANTOS GISLEI FREIRE DE OLIVEIRA ALVARO FERNANDES DE OLIVEIRA NETO DBFarma  242959152000103
+242.95915.2000.1/03 TOTALMENTE BELA DISTRIBUIDORA     Regional N / NE / CO           DE01                 ES AMANDA PINNA SANTOS GISLEI FREIRE DE OLIVEIRA ALVARO FERNANDES DE OLIVEIRA NETO DBFarma  242959152000103
+
+
+5. RESUMO
+Investigação concluída.
+Os dados originais não foram modificados.
